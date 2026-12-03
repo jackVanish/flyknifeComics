@@ -96,27 +96,7 @@ such power, he fights on the side of good. He can be found at [mirthturtle.com](
     <dd><q>Better watch out when my wrecking bar's CYBER-D METER is full- critical strike! <em>Atari!</em></q></dd>
 </dl>
 
-{% include content/heading.html type="h3" title="STEWART DELO" %}
-
-<dl class="about-details">
-    <dt>ORIGINAL APPEARANCE:</dt>
-    <dd><em>The Doom of Killganon: The Many Fanged Maw of Space</em></dd>
-</dl>
-
-Scion of Supernovas. Last of the Ravenous Hearts. <em>Deadstarr</em>. He of many names, dimension-wrangling space bandit Stewart once rode his Starcycle to fortune and fame. Now, he rides it to glory in the long war against COMMANDER ZETA. But on his heels ride the Horsemen, the Jade Fortress, and the Diamondrot that claimed Zargol Seven. Can he ditch his past, or has he just brought a whole new war to HALIFAX_1?
-
-<dl class="about-details">
-    <dt>STRENGTH:</dt>
-    <dd>99</dd>
-    <dt>LATERAL ATTACK POWER:</dt>
-    <dd>2</dd>
-    <dt>CYBER-DECK:</dt>
-    <dd>N/A</dd>
-    <dt>QUOTE:</dt>
-    <dd><q>Hawkwind is the BEST! THEY'RE THE BEST!</q></dd>
-</dl>
-
 --------
 
+(Flyknife Comics is owned and operated by Bruce Delo, with semi-regular collaborations by <a href="https://www.mirthturtle.com/" title="">Christian DeWolf</a>. Site design by <a href="https://chrisburnell.com/" title="">Chris Burnell</a>. Flyknife Comics is based in Canada and produces small-press comic books for a wide audience. All work on the site, unless otherwise indicated, is licensed under a {{ site.copyright }}.)
 
-(Flyknife Comics is owned and operated by Bruce Delo, with semi-regular collaborations by <a href="https://mirthturtle.com/" title="">Christian DeWolf</a> and Stewart Delo. Site design by <a href="https://chrisburnell.com/" title="">Chris Burnell</a>. Flyknife Comics is based in Canada and produces small-press comic books for a wide audience. All work on the site, unless otherwise indicated, is licensed under a {{ site.copyright }}.)
