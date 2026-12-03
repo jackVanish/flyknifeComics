@@ -98,5 +98,5 @@ such power, he fights on the side of good. He can be found at [mirthturtle.com](
 
 --------
 
-
 (Flyknife Comics is owned and operated by Bruce Delo, with semi-regular collaborations by <a href="https://www.mirthturtle.com/" title="">Christian DeWolf</a>. Site design by <a href="https://chrisburnell.com/" title="">Chris Burnell</a>. Flyknife Comics is based in Canada and produces small-press comic books for a wide audience. All work on the site, unless otherwise indicated, is licensed under a {{ site.copyright }}.)
+
